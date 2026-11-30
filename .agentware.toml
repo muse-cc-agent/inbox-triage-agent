@@ -1,0 +1,5 @@
+[agent]
+name = "inbox-triage-agent"
+track = "Inbox & Calendar"
+entrypoint = "python3 -m src.cli --inbox data/inbox.json --calendar data/calendar.json --out traces/"
+runtime = "python3.11+"
